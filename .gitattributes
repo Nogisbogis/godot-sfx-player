@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.ogg binary
+# Downloads through the Godot Asset Library contain only the addon.
+/demo export-ignore
+/tests export-ignore
+/sfx export-ignore
+/project.godot export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/docs export-ignore
