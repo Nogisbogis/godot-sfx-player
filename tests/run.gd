@@ -49,6 +49,8 @@ func _ready() -> void:
 	_check(repeats == 0, "play_random() never plays the same sound twice in a row")
 
 	SFX.stop_all()
+	# Let the audio server release the stopped sounds before the program ends.
+	await get_tree().create_timer(0.5).timeout
 	print("%d checks, %d failed" % [_count, _failed])
 	get_tree().quit(1 if _failed > 0 else 0)
 
